@@ -95,7 +95,7 @@ public class Polynomial {
 	 */
 	public Polynomial multiply(double a) {
 		double[] returner = new double[this.getDegree()+1];
-		for (int i=0;i<=this.getDegree()+1;i++)
+		for (int i=0;i<=this.getDegree();i++)
 			returner[i]=(this.coefficientArr[i] * a);
 		return new Polynomial(returner);
 	}

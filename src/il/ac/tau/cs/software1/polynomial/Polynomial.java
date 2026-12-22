@@ -37,7 +37,7 @@ public class Polynomial {
 			if (coefficientArr[i]!=0.0)
 				return i;
 		}
-		return 0.0;
+		return 0;
 	}
 
 	/*
@@ -133,6 +133,6 @@ public class Polynomial {
 	 * is 0, and the value of the second derivative at x is not 0.
 	 */
 	public boolean isExtrema(double x) {
-		return ((this.getFirstDerivation().computePolynomial(x)==0)&&(this.getFirstDerivation().getFirstDerivation()!=0));
+		return ((this.getFirstDerivation().computePolynomial(x))==0.0)&&((this.getFirstDerivation().getFirstDerivation().computePolynomial(x)!=0.0));
 	}
 }

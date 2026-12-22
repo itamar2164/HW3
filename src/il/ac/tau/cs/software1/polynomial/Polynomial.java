@@ -81,7 +81,7 @@ public class Polynomial {
 	 */
 	public Polynomial adds(Polynomial polynomial) {
 		double[] returner=new double[Math.max(this.getDegree(),polynomial.getDegree())+1];
-		for (int i=0;i<this.getDegree();i++)
+		for (int i=0;i<=this.getDegree();i++)
 			returner[i]+=this.coefficientArr[i];
 		for(int i=0;i<=polynomial.getDegree();i++)
 			returner[i]+=polynomial.getCoefficient(i);
